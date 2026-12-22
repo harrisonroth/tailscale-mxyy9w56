@@ -7,9 +7,9 @@ services:
       - key: TAILSCALE_AUTHKEY
         sync: false
       - key: TAILSCALE_VERSION
-        value: 1.96.4
+        value: 1.106.6
       - key: ADVERTISE_ROUTES
-        value: 10.0.0.0/8
+        value: 10.215.68.104/32
     disk:
       name: tailscale-state
       mountPath: /var/lib/tailscale
